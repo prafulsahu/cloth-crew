@@ -1,0 +1,71 @@
+package com.socialseller.newclothcrew.model.globaldata
+
+data class GlobalResponseData(
+    val data: Data
+) {
+    data class Data(
+        val id: Int,
+        val subscription_price: Int,
+        val cod_enabled: Boolean,
+        val cod_prepaid: String,
+        val cod_prepaid_type: String,
+        val prepaid_discount: String,
+        val prepaid_discount_type: String,
+        val shipping_value: Int,
+        val shipping_value_type: String,
+        val razorpay_key: String?,
+        val razorpay_secret: String?,
+        val withdraw_limit: Int,
+        val razorpayX_account_number: String?,
+        val shiprocket_username: String?,
+        val shiprocket_password: String?,
+        val is_shiprocket_enabled: Boolean?,
+        val shiprocket_token: String?,
+        val selected_payment_gateway: String?,
+        val selected_shipment: String?,
+        val bulk_pricing: Boolean,
+        val cashfree_client_secret: String?,
+        val cashfree_client_id: String?,
+        val phonepe_merchant_id: String?,
+        val phonepe_merchant_key: String?,
+        val phonepe_key_index: String?,
+        val firebase_auth: String?,
+        val firebase_topic: String?,
+        val user_verification_method: String?,
+        val msg_balance: Int,
+        val msg91_template_id: String?,
+        val msg91_api_key: String?,
+        val return_request: Boolean,
+        val return_request_period: Int,
+        val store_link: String?,
+        val personal_id: String?,
+        val notification_enabled: Boolean,
+        val interakt_api_key: String?,
+        val otp_template_id: String?,
+        val campaign_template_id: String?,
+        val order_template_id: String?,
+        val product_template_id: String?,
+        val collection_template_id: String?,
+        val subscription_template_id: String?,
+        val payout_template_id: String?,
+        val facebook_pixel: String?,
+        val createdAt: String,
+        val updatedAt: String,
+        val server_subscription: ServerSubscription?,
+        val server_fee: Int
+    )
+
+    data class ServerSubscription(
+        val id: Int,
+        val order_id: String?,
+        val amount: String?,
+        val payment_id: String?,
+        val purchaseType: String?,
+        val valid_from: String?,
+        val valid_to: String?,
+        val is_paid: Boolean,
+        val status: String?,
+        val createdAt: String?,
+        val updatedAt: String?
+    )
+}

@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/home_nav_graph"
+    app:startDestination="@id/homeFragment">
+
+
+    <!-- 🔹 Global action (can be called from ANY fragment) -->
+    <action
+        android:id="@+id/action_global_to_storeLocationFragment"
+        app:destination="@id/storeLocationFragment" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.socialseller.newclothcrew.ui.home.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_storeHomeFragment"
+            app:destination="@id/storeHomeFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_allProductsFragment2"
+            app:destination="@id/allProductsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_collectionProductFragment"
+            app:destination="@id/collectionProductFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_subcategoryFragment"
+            app:destination="@id/subcategoryFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/proPlansFragment"
+        android:name="com.socialseller.newclothcrew.ui.proplans.ProPlansFragment"
+        android:label="fragment_pro_plans"
+        tools:layout="@layout/fragment_pro_plans" />
+    <fragment
+        android:id="@+id/savedFragment"
+        android:name="com.socialseller.newclothcrew.ui.saved.SavedFragment"
+        android:label="fragment_saved"
+        tools:layout="@layout/fragment_saved" >
+        <action
+            android:id="@+id/action_savedFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/returnsFragment"
+        android:name="com.socialseller.newclothcrew.ui.returns.BookingProductFragment"
+        android:label="fragment_returns"
+        tools:layout="@layout/fragment_returns">
+        <action
+            android:id="@+id/action_returnsFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/ordersFragment"
+        android:name="com.socialseller.newclothcrew.ui.order.OrdersFragment"
+        android:label="fragment_orders"
+        tools:layout="@layout/fragment_orders" />
+    <fragment
+        android:id="@+id/storeLocationFragment"
+        android:name="com.socialseller.newclothcrew.ui.home.storelocation.StoreLocationFragment"
+        android:label="fragment_store_location"
+        tools:layout="@layout/fragment_store_location">
+        <action
+            android:id="@+id/action_storeLocationFragment_to_singleStoreFragment"
+            app:destination="@id/singleStoreFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/singleStoreFragment"
+        android:name="com.socialseller.newclothcrew.ui.home.storelocation.singlestore.SingleStoreFragment"
+        android:label="fragment_single_store"
+        tools:layout="@layout/fragment_single_store">
+
+        <argument
+            android:name="storeTitle"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_singleStoreFragment_to_storeHomeFragment"
+            app:destination="@id/storeHomeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.socialseller.newclothcrew.ui.profile.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" />
+    <fragment
+        android:id="@+id/profileDetailsFragment"
+        android:name="com.socialseller.newclothcrew.ui.profile.profiledetails.ProfileDetailsFragment"
+        android:label="fragment_profile_details"
+        tools:layout="@layout/fragment_profile_details" />
+    <fragment
+        android:id="@+id/orderDetailsFragment"
+        android:name="com.socialseller.newclothcrew.ui.order.orderdetails.OrderDetailsFragment"
+        android:label="fragment_order_details"
+        tools:layout="@layout/fragment_order_details">
+        <action
+            android:id="@+id/action_orderDetailsFragment_to_cancellationRequestFragment"
+            app:destination="@id/cancellationRequestFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/productDetailsFragment"
+        android:name="com.socialseller.newclothcrew.ui.productdetails.ProductDetailsFragment"
+        android:label="fragment_product_details"
+        tools:layout="@layout/fragment_product_details">
+        <argument
+            android:name="productId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_productDetailsFragment_to_sizeChartBottomSheet"
+            app:destination="@id/sizeChartBottomSheet" />
+        <action
+            android:id="@+id/action_productDetailsFragment_to_buyNowFragment"
+            app:destination="@id/buyNowFragment" />
+        <action
+            android:id="@+id/action_productDetailsFragment_to_rentedFragment"
+            app:destination="@id/rentedFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/myCartFragment"
+        android:name="com.socialseller.newclothcrew.ui.mycart.MyCartFragment"
+        android:label="fragment_my_cart"
+        tools:layout="@layout/fragment_my_cart">
+        <action
+            android:id="@+id/action_myCartFragment_to_addAddressFragment"
+            app:destination="@id/addAddressFragment" />
+        <action
+            android:id="@+id/action_myCartFragment_to_paymentFragment"
+            app:destination="@id/paymentFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/deliveryAddressFragment"
+        android:name="com.socialseller.newclothcrew.ui.deliveryaddress.DeliveryAddressFragment"
+        android:label="fragment_delivery_address"
+        tools:layout="@layout/fragment_delivery_address">
+        <action
+            android:id="@+id/action_deliveryAddressFragment_to_addAddressFragment"
+            app:destination="@id/addAddressFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/paymentFragment"
+        android:name="com.socialseller.newclothcrew.ui.payment.PaymentFragment"
+        android:label="fragment_payment"
+        tools:layout="@layout/fragment_payment">
+
+        <argument
+            android:name="totalItems"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="grandTotal"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="subTotal"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="securityDeposit"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="walletCoin"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="discount"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="shipping"
+            android:defaultValue="null"
+            app:argType="string" />
+        <argument
+            android:name="variants"
+            app:argType="com.socialseller.newclothcrew.model.cart.Variant[]" />
+        <action
+            android:id="@+id/action_paymentFragment_to_payOnDeliveryFragment"
+            app:destination="@id/payOnDeliveryFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/payOnDeliveryFragment"
+        android:name="com.socialseller.newclothcrew.ui.payondelivery.PayOnDeliveryFragment"
+        android:label="fragment_pay_on_delivery"
+        tools:layout="@layout/fragment_pay_on_delivery">
+
+        <argument android:name="paymentMethod" app:argType="string" />
+
+        <argument
+            android:name="totalItems"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="grandTotal"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <argument
+            android:name="subTotal"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="securityDeposit"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="walletCoin"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="discount"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="shipping"
+            android:defaultValue="null"
+            app:argType="string" />
+        <argument
+            android:name="variants"
+            app:argType="com.socialseller.newclothcrew.model.cart.Variant[]" />
+        <action
+            android:id="@+id/action_payOnDeliveryFragment_to_orderConfirmationFragment"
+            app:destination="@id/orderConfirmationFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/cancellationRequestFragment"
+        android:name="com.socialseller.newclothcrew.ui.cancellationrequest.CancellationRequestFragment"
+        android:label="fragment_cancellation_request"
+        tools:layout="@layout/fragment_cancellation_request">
+
+        <argument
+            android:name="orderId"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <argument
+            android:name="orderVariantId"
+            android:defaultValue="0"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_cancellationRequestFragment_to_cancellationConfirmFragment"
+            app:destination="@id/cancellationConfirmFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/cancellationConfirmFragment"
+        android:name="com.socialseller.newclothcrew.ui.cancellationconfirm.CancellationConfirmFragment"
+        android:label="fragment_cancellation_confirm"
+        tools:layout="@layout/fragment_cancellation_confirm" />
+    <fragment
+        android:id="@+id/orderConfirmationFragment"
+        android:name="com.socialseller.newclothcrew.ui.orderconfirmation.OrderConfirmationFragment"
+        android:label="fragment_order_confirmation"
+        tools:layout="@layout/fragment_order_confirmation">
+        <argument
+            android:name="orderId"
+            android:defaultValue="0"
+            app:argType="integer" />
+
+        <!--        <argument-->
+        <!--            android:name="orderPlacedResponse"-->
+        <!--            app:argType="com.socialseller.newclothcrew.model.orderconfirmation.OrderPlacedResponse" />-->
+    </fragment>
+    <fragment
+        android:id="@+id/walletFragment"
+        android:name="com.socialseller.newclothcrew.ui.wallet.WalletFragment"
+        android:label="fragment_wallet"
+        tools:layout="@layout/fragment_wallet" />
+    <fragment
+        android:id="@+id/addWalletBalanceFragment"
+        android:name="com.socialseller.newclothcrew.ui.wallet.AddWalletBalanceFragment"
+        android:label="fragment_add_wallet_balance"
+        tools:layout="@layout/fragment_add_wallet_balance" />
+    <fragment
+        android:id="@+id/addAddressFragment"
+        android:name="com.socialseller.newclothcrew.ui.deliveryaddress.addaddress.AddAddressFragment"
+        android:label="fragment_add_address"
+        tools:layout="@layout/fragment_add_address">
+        <argument
+            android:name="storeTitle"
+            app:argType="string" />
+
+        <argument
+            android:name="addressModel"
+            app:argType="com.socialseller.newclothcrew.model.address.MyAddress"
+            app:nullable="true" />
+    </fragment>
+    <fragment
+        android:id="@+id/coinsFragment"
+        android:name="com.socialseller.newclothcrew.ui.coins.CoinsFragment"
+        android:label="fragment_coins"
+        tools:layout="@layout/fragment_coins" />
+    <fragment
+        android:id="@+id/searchFragment"
+        android:name="com.socialseller.newclothcrew.ui.search.SearchFragment"
+        android:label="fragment_search"
+        tools:layout="@layout/fragment_search" />
+    <fragment
+        android:id="@+id/storeHomeFragment"
+        android:name="com.socialseller.newclothcrew.ui.storehome.home.StoreHomeFragment"
+        android:label="fragment_store_home"
+        tools:layout="@layout/fragment_store_home">
+        <!-- Argument definition -->
+        <argument
+            android:name="storeId"
+            app:argType="string" />
+        <argument
+            android:name="storeName"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_storeHomeFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+        <action
+            android:id="@+id/action_storeHomeFragment_to_allProductsFragment"
+            app:destination="@id/allProductsFragment" />
+        <action
+            android:id="@+id/action_storeHomeFragment_to_collectionProductFragment"
+            app:destination="@id/collectionProductFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/allProductsFragment"
+        android:name="com.socialseller.newclothcrew.ui.allproducts.AllProductsFragment"
+        android:label="fragment_all_products"
+        tools:layout="@layout/fragment_all_products">
+        <argument
+            android:name="categoryId"
+            app:argType="integer" />
+        <argument
+            android:name="productName"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_allProductsFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <!--It is a bottom sheet  not a fragment-->
+    <fragment
+        android:id="@+id/sizeChartBottomSheet"
+        android:name="com.socialseller.newclothcrew.ui.bottomsheet.SizeChartBottomSheet"
+        android:label="SizeChartBottomSheet">
+        <argument
+            android:name="variants"
+            app:argType="com.socialseller.newclothcrew.model.productdetails.Variant[]" />
+    </fragment>
+    <fragment
+        android:id="@+id/newSearchFragment"
+        android:name="com.socialseller.newclothcrew.ui.search.NewSearchFragment"
+        android:label="fragment_new_search"
+        tools:layout="@layout/fragment_new_search">
+        <action
+            android:id="@+id/action_newSearchFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/collectionProductFragment"
+        android:name="com.socialseller.newclothcrew.ui.collectionproduct.CollectionProductFragment"
+        android:label="fragment_collection_product"
+        tools:layout="@layout/fragment_collection_product">
+        <argument
+            android:name="collectionId"
+            app:argType="integer" />
+        <argument
+            android:name="collectionName"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_collectionProductFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/buyNowFragment"
+        android:name="com.socialseller.newclothcrew.ui.buynow.BuyNowFragment"
+        android:label="fragment_buy_now"
+        tools:layout="@layout/fragment_buy_now">
+        <argument
+            android:name="buyNowModel"
+            app:argType="com.socialseller.newclothcrew.model.buynow.BuyNowModel" />
+    </fragment>
+    <fragment
+        android:id="@+id/rentedFragment"
+        android:name="com.socialseller.newclothcrew.ui.rented.RentedFragment"
+        android:label="fragment_rented"
+        tools:layout="@layout/fragment_rented">
+        <argument
+            android:name="storeId"
+            app:argType="string"
+            app:nullable="true" />
+        <argument
+            android:name="rentNowModel"
+            app:argType="com.socialseller.newclothcrew.model.rented.RentNowModel" />
+    </fragment>
+    <fragment
+        android:id="@+id/notificationFragment"
+        android:name="com.socialseller.newclothcrew.ui.notification.NotificationFragment"
+        android:label="fragment_notification"
+        tools:layout="@layout/fragment_notification" />
+    <fragment
+        android:id="@+id/mainMeasurementFragment"
+        android:name="com.socialseller.newclothcrew.ui.MainMeasurementFragment"
+        android:label="fragment_main_measurement"
+        tools:layout="@layout/fragment_main_measurement" />
+    <fragment
+        android:id="@+id/scannerFragment"
+        android:name="com.socialseller.newclothcrew.ui.ScannerFragment"
+        android:label="fragment_scanner"
+        tools:layout="@layout/fragment_scanner" >
+        <action
+            android:id="@+id/action_scannerFragment_to_productDetailsFragment"
+            app:destination="@id/productDetailsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/categoryFragment"
+        android:name="com.socialseller.newclothcrew.ui.category.CategoryFragment"
+        android:label="fragment_category"
+        tools:layout="@layout/fragment_category" >
+        <action
+            android:id="@+id/action_categoryFragment_to_collectionProductFragment"
+            app:destination="@id/collectionProductFragment" />
+        <action
+            android:id="@+id/action_categoryFragment_to_allProductsFragment"
+            app:destination="@id/allProductsFragment" />
+        <action
+            android:id="@+id/action_categoryFragment_to_subcategoryFragment"
+            app:destination="@id/subcategoryFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/subcategoryFragment"
+        android:name="com.socialseller.newclothcrew.ui.subcategory.SubcategoryFragment"
+        android:label="fragment_subcategory"
+        tools:layout="@layout/fragment_subcategory">
+        <argument android:name="categoryId" app:argType="integer"/>
+        <argument android:name="categoryName" app:argType="string"/>
+        <action
+            android:id="@+id/action_subcategoryFragment_to_allProductsFragment"
+            app:destination="@id/allProductsFragment" />
+    </fragment>
+</navigation>

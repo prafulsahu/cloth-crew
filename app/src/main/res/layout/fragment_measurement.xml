@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/white"
+    tools:context=".ui.measurement.MeasurementFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <ImageButton
+                app:tint="@color/maroon"
+                android:id="@+id/backButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:src="@drawable/keyboard_backspace" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:fontFamily="@font/inter_18pt_bold"
+                android:text="Your Measurement"
+                android:textColor="@color/maroon"
+                android:textSize="16sp" />
+
+            <TextView
+                android:padding="4dp"
+                android:id="@+id/skipText"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Skip"
+                android:fontFamily="@font/inter_18pt_regular"
+                android:textColor="@color/blue"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Gender Selection -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Gender"
+            android:textColor="@android:color/black"
+            android:textSize="14sp"
+            android:fontFamily="@font/inter_18pt_medium"/>
+
+        <RadioGroup
+            android:id="@+id/genderRadioGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <RadioButton
+                android:textColor="@color/light_black"
+                android:id="@+id/maleRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:buttonTint="@color/maroon"
+                android:checked="true"
+                android:fontFamily="@font/inter_18pt_regular"
+                android:text="Male" />
+
+            <RadioButton
+                android:textColor="@color/light_black"
+                android:id="@+id/femaleRadioButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:fontFamily="@font/inter_18pt_regular"
+                android:buttonTint="@color/maroon"
+                android:text="Female" />
+        </RadioGroup>
+
+        <!-- Human Body Image -->
+        <ImageView
+            android:id="@+id/genderImageView"
+            android:layout_width="match_parent"
+            android:layout_height="330dp"
+            android:layout_marginTop="16dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/male_measurement" />
+
+        <!-- Measurements Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Measurements (in cm)"
+            android:textSize="14sp"
+            android:textColor="@color/light_black"
+            android:fontFamily="@font/inter_18pt_medium"/>
+
+        <!-- Measurement Inputs -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="6"
+            android:layout_marginTop="12dp"
+            android:columnOrderPreserved="false"
+            android:alignmentMode="alignMargins">
+
+            <!-- Armhole / Armpit -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Armhole/armpit"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerArmhole"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Shoulder -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Shoulder"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:padding="8dp"
+                    android:background="@drawable/bottom_line_spinner"
+                    android:id="@+id/spinnerShoulder"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Biceps -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Biceps"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerBiceps"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Chest -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Chest"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerChest"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Waist -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Waist"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerWaist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Hips -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Hips"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerHips"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Sleeve Length -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Sleeves length"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerSleeves"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Outside Leg -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Outside Leg"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerOutsideLeg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Thigh -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Thigh"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerThigh"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- Ankle -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:orientation="vertical"
+                android:layout_margin="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_18pt_regular"
+                    android:text="Ankle"
+                    android:textColor="@color/light_black"
+                    android:textSize="12sp" />
+
+                <Spinner
+                    android:background="@drawable/bottom_line_spinner"
+                    android:padding="8dp"
+                    android:id="@+id/spinnerAnkle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </GridLayout>
+
+        <!-- Save Button -->
+        <Button
+            android:layout_gravity="center"
+            android:id="@+id/finishButton"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Finish"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#7B2C29"
+            android:textColor="@android:color/white"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+</ScrollView >

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".ui.otpverify.OTPVerifyFragment">
+
+    <!-- Top Image Section -->
+    <ImageView
+        android:id="@+id/topImage"
+        android:layout_width="0dp"
+        android:layout_height="250dp"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/walkthrough"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Back Icon -->
+    <ImageButton
+        android:id="@+id/backButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/keyboard_backspace"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/white" />
+
+    <!-- Brand Logo / Text -->
+    <ImageView
+        android:id="@+id/appName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="65dp"
+        android:layout_marginTop="45dp"
+        android:src="@drawable/logo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/topImage" />
+
+    <!-- White Wave Shape (Optional, replace with ImageView if you have shape) -->
+
+
+    <!-- Main Content Container -->
+    <LinearLayout
+        android:id="@+id/contentContainer"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topImage">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_18pt_medium"
+            android:text="Enter OTP"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+        <!-- Subtext -->
+        <TextView
+            android:id="@+id/textViewMaskMobile"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:text="6 digit OTP sent to XXXXXX8374"
+            android:textColor="@android:color/darker_gray"
+            android:textSize="14sp" />
+
+        <!-- Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/inter_18pt_medium"
+            android:text="Enter OTP here"
+            android:textColor="@android:color/black"
+            android:textSize="14sp" />
+
+        <!-- OTP Fields -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:weightSum="6">
+
+            <EditText
+                android:id="@+id/otp1"
+                style="@style/OtpEditTextStyle"
+                android:layout_weight="1" />
+
+            <EditText
+                android:id="@+id/otp2"
+                style="@style/OtpEditTextStyle"
+                android:layout_weight="1" />
+
+            <EditText
+                android:id="@+id/otp3"
+                style="@style/OtpEditTextStyle"
+                android:layout_weight="1" />
+
+            <EditText
+                android:id="@+id/otp4"
+                style="@style/OtpEditTextStyle"
+                android:layout_weight="1" />
+
+            <EditText
+                android:id="@+id/otp5"
+                style="@style/OtpEditTextStyle"
+                android:layout_weight="1" />
+
+            <EditText
+                android:id="@+id/otp6"
+                style="@style/OtpEditTextStyle"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <!-- Resend OTP -->
+        <LinearLayout
+            android:gravity="center"
+            android:layout_marginTop="70dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+
+                android:text="OTP not Received?"
+                android:textSize="14sp" />
+            <TextView
+                android:id="@+id/textResendOtp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=" Resend OTP"
+                android:textColor="@color/maroon"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+
+        <!-- Verify OTP Button -->
+        <Button
+            android:id="@+id/verifyOtpButton"
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:enabled="false"
+            android:background="@drawable/button_filled"
+            android:padding="12dp"
+            android:text="Verify OTP"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="16dp">
+    <ImageView
+        android:id="@+id/closeCharSize"
+        app:tint="@color/black"
+        android:layout_gravity="end"
+        android:src="@drawable/cancel_24px"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="360dp"
+        android:src="@drawable/male_measurement" />
+
+    <TextView
+        android:id="@+id/size_chart_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/inter_18pt_regular"
+        android:text="SIZE CHART"
+        android:textColor="#666"
+        android:textSize="16sp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp">
+
+        <TableLayout
+            android:id="@+id/variantTable"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/white"
+            android:shrinkColumns="*"
+            android:stretchColumns="*">
+
+            <!-- Header Row -->
+            <TableRow>
+
+                <TextView
+                    android:fontFamily="@font/inter_18pt_medium"
+                    style="@style/TableCellHeader"
+                    android:text="Size" />
+
+                <TextView
+                    android:fontFamily="@font/inter_18pt_medium"
+                    style="@style/TableCellHeader"
+                    android:text="Armpit" />
+
+                <TextView
+                    android:fontFamily="@font/inter_18pt_medium"
+                    style="@style/TableCellHeader"
+                    android:text="Biceps" />
+
+                <TextView
+                    android:fontFamily="@font/inter_18pt_medium"
+                    style="@style/TableCellHeader"
+                    android:text="Chest" />
+
+                <TextView
+                    android:fontFamily="@font/inter_18pt_medium"
+                    style="@style/TableCellHeader"
+                    android:text="Waist" />
+
+                <TextView
+                    android:fontFamily="@font/inter_18pt_medium"
+                    style="@style/TableCellHeader"
+                    android:text="Hips" />
+            </TableRow>
+
+            <!-- Data Rows -->
+            <TableRow>
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="XS" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+            </TableRow>
+
+            <!-- Repeat rows for S, M, L, XL, Free -->
+            <!-- S -->
+            <TableRow>
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="S" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+            </TableRow>
+
+            <!-- M -->
+            <TableRow>
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="M" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+            </TableRow>
+
+            <!-- L -->
+            <TableRow>
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="L" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+            </TableRow>
+
+            <!-- XL -->
+            <TableRow>
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="XL" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="45" />
+            </TableRow>
+
+            <!-- Free -->
+            <TableRow>
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="Free" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="48" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="48" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="48" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="48" />
+
+                <TextView
+                    style="@style/TableCell"
+                    android:text="48" />
+            </TableRow>
+
+        </TableLayout>
+    </HorizontalScrollView>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="maroon">#832728</color>
+    <color name="blue">#1A7DF0</color>
+    <color name="light_blush">#F2EAE8</color>
+    <color name="purple">#401236</color>
+    <color name="greycolor">#626260</color>
+    <color name="brand_orange">#E94E21</color>
+    <color name="green">#4CAF50</color>
+    <color name="red">#D32F2F</color>
+    <color name="light_black">#222222</color>
+    <color name="gre_06">#C6C5C5</color>
+    <color name="light_cream">#F2EAE8</color>
+    <color name="heading_grey">#898989</color>
+
+<!--    <color name="maroon">#7A1E1E</color>-->
+    <color name="maroon_light">#E6CACA</color>
+
+
+</resources>

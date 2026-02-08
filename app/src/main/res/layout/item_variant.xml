@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/transparent"
+    android:gravity="center"
+    android:layout_margin="6dp">
+
+    <!-- Product Image -->
+    <ImageView
+        android:id="@+id/imgVariant"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_variant_selector"
+        android:padding="4dp" />
+
+    <TextView
+        android:id="@+id/tvVariantName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Red"
+        android:textSize="14sp"
+        android:fontFamily="@font/inter_18pt_regular"
+        android:textColor="#757575"
+        android:layout_marginTop="4dp"
+        android:gravity="center" />
+
+    <!-- Stock count -->
+    <TextView
+        android:id="@+id/tvStockCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="30 left"
+        android:textSize="14sp"
+        android:fontFamily="@font/inter_18pt_regular"
+        android:textColor="#757575"
+        android:layout_marginTop="4dp"
+        android:gravity="center" />
+
+</LinearLayout>

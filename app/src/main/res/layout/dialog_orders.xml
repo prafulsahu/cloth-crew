@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_rounding"
+    android:padding="24dp">
+
+    <!-- Close button -->
+    <ImageView
+        android:id="@+id/ivClose"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/close"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Greeting -->
+
+    <LinearLayout
+        android:id="@+id/tvGreeting"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_18pt_medium"
+            android:text="Hello "
+            android:textColor="@color/light_black"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/userNameTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_18pt_semi_bold"
+            android:text=" Yuvi"
+            android:textColor="@color/light_black"
+            android:textSize="20sp" />
+    </LinearLayout>
+
+
+    <!-- Description -->
+    <TextView
+        android:id="@+id/tvDesc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:fontFamily="@font/inter_18pt_regular"
+        android:gravity="center"
+        android:text="Welcome to my order page,\nSelect the below tab to start with"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvGreeting" />
+
+    <!-- Tabs layout -->
+    <LinearLayout
+        android:id="@+id/layoutTabs"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvDesc">
+
+        <!-- Tab 1 -->
+
+        <!-- Tab 2 -->
+        <TextView
+            android:id="@+id/tabCurrent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tab_unselected"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Current Online\nOrders"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/tabPastOnline"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tab_unselected"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Past Online\nOrders"
+            android:textSize="13sp" />
+
+        <!-- Tab 3 -->
+        <TextView
+            android:id="@+id/tabPastStore"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_tab_unselected"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:gravity="center"
+            android:padding="8dp"
+            android:text="Past Store\nOrders"
+            android:textSize="13sp" />
+
+    </LinearLayout>
+
+    <!-- GO Button -->
+    <Button
+        android:id="@+id/btnGo"
+        android:layout_width="80dp"
+        android:layout_height="45dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/button_filled"
+        android:fontFamily="@font/inter_18pt_medium"
+        android:text="GO"
+        android:textColor="@android:color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutTabs" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

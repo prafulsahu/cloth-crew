@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/feedbackContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_bg_rounded"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!-- Step 1: Rating View -->
+    <LinearLayout
+        android:id="@+id/stepRating"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Did you like shopping with us? Let us know how much :)"
+            android:textSize="16sp"
+            android:fontFamily="@font/inter_18pt_semi_bold"
+            android:gravity="center"
+            android:paddingBottom="12dp"
+            android:textColor="@color/black" />
+
+        <LinearLayout
+            android:id="@+id/ratingContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="4dp">
+
+            <TextView
+                android:fontFamily="@font/inter_18pt_medium"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="@color/greycolor"
+                android:text="Disappointed"
+                android:textSize="12sp" />
+
+            <TextView
+                android:textColor="@color/greycolor"
+                android:fontFamily="@font/inter_18pt_medium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Highly satisfied"
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnNextFromRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Next"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/white"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp" />
+    </LinearLayout>
+
+    <!-- Step 2: Text Feedback -->
+    <LinearLayout
+        android:id="@+id/stepFeedbackText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="We are glad you loved shopping with us. Let us know what worked."
+            android:textSize="16sp"
+            android:fontFamily="@font/inter_18pt_semi_bold"
+            android:gravity="center"
+            android:paddingBottom="12dp"
+            android:textColor="@color/black" />
+
+        <EditText
+            android:id="@+id/editFeedback"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:textColor="@color/black"
+            android:gravity="top|start"
+            android:textColorHint="@color/gre_06"
+            android:background="@drawable/rect_stroke_gray"
+            android:hint="Type your feedback here..."
+            android:padding="8dp" />
+
+        <ProgressBar
+            android:id="@+id/progressSubmit"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:visibility="gone"
+            android:layout_gravity="center"
+            style="?android:attr/progressBarStyleLarge" />
+
+        <LinearLayout
+            android:id="@+id/stepFeedbackTextButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_marginTop="16dp">
+
+            <Button
+                android:id="@+id/btnBackFromFeedback"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_18pt_regular"
+                android:textColor="@color/white"
+                android:text="Back" />
+
+            <Button
+                android:fontFamily="@font/inter_18pt_regular"
+                android:textColor="@color/white"
+                android:id="@+id/btnSubmitFeedback"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="Submit" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Step 3: Thank You Message -->
+    <LinearLayout
+        android:id="@+id/stepThankYou"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thank you for your valuable feedback."
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_18pt_semi_bold"
+            android:gravity="center"
+            android:textColor="@color/black"
+            android:padding="16dp" />
+
+        <Button
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/white"
+            android:id="@+id/btnCloseThankYou"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Close" />
+    </LinearLayout>
+
+</LinearLayout>

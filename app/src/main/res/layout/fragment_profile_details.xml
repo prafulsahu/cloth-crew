@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".ui.profile.profiledetails.ProfileDetailsFragment">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        android:background="@color/light_blush"
+        android:gravity="center">
+
+        <ImageButton
+            android:id="@+id/backImageButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:src="@drawable/keyboard_backspace"
+            app:tint="@color/maroon" />
+
+        <TextView
+            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="16dp"
+            android:fontFamily="@font/inter_18pt_medium"
+            android:text="Profile"
+            android:textColor="@color/maroon"
+            android:textSize="18sp" />
+        <TextView
+            android:id="@+id/editTextView"
+            android:padding="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:text="Edit"
+            android:textColor="@color/blue"
+            android:textSize="14sp" />
+        <TextView
+            android:id="@+id/cancelTextView"
+            android:visibility="gone"
+            android:padding="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:text="Cancel"
+            android:textColor="@color/brand_orange"
+            android:textSize="14sp" />
+    </LinearLayout>
+    <LinearLayout
+        android:padding="16dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="16dp">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/profileImage"
+                app:civ_border_width="1dp"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                app:civ_border_color="@color/maroon"
+                android:scaleType="centerCrop"
+                android:src="@drawable/avatar" />
+
+            <ImageView
+                android:id="@+id/editIcon"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="bottom|end"
+                android:layout_marginBottom="4dp"
+                android:padding="4dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/add_profile_icon"
+                app:layout_constraintBottom_toBottomOf="@id/profileImage"
+                app:layout_constraintEnd_toEndOf="@id/profileImage" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:visibility="gone"
+            android:id="@+id/premiumLayout"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:src="@drawable/quality"
+                android:layout_width="24dp"
+                android:layout_height="24dp"/>
+            <TextView
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/maroon"
+                android:fontFamily="@font/poppins_semibold"
+                android:textSize="14sp"
+                android:text="Premium Member"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Profile Details"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/black"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Full Name*"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/greycolor"
+            android:textSize="13sp" />
+
+        <!-- Full Name Value -->
+        <EditText
+            android:id="@+id/fullNameEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:padding="16dp"
+            android:textColorHint="@color/greycolor"
+            android:background="@drawable/bottom_line"
+            android:hint="Enter Your Name"
+            android:textColor="@android:color/black"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Mobile Number*"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/greycolor"
+            android:textSize="13sp" />
+
+        <!-- Full Name Value -->
+        <EditText
+            android:enabled="false"
+            android:id="@+id/mobileNumberEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:padding="16dp"
+            android:textColorHint="@color/greycolor"
+            android:background="@drawable/bottom_line"
+            android:hint="Enter Your Number"
+            android:textColor="@android:color/black"
+            android:textSize="16sp" />
+
+
+        <Button
+            android:id="@+id/saveButton"
+            android:visibility="gone"
+            android:layout_marginTop="28dp"
+            android:text="Save"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:background="@drawable/button_filled"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+
+
+</LinearLayout>

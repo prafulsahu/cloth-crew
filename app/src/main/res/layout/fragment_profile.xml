@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".ui.profile.ProfileFragment">
+
+    <LinearLayout
+        android:elevation="2dp"
+        android:gravity="center"
+        android:background="@color/light_blush"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize">
+
+        <ImageButton
+            android:id="@+id/backImageButton"
+            app:tint="@color/maroon"
+            android:padding="8dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/keyboard_backspace"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <ImageView
+            app:tint="@color/brand_orange"
+            android:src="@drawable/logo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <LinearLayout
+            android:gravity="end"
+            android:layout_weight="1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/qrScanner"
+                android:layout_marginEnd="8dp"
+                app:tint="@color/maroon"
+                android:src="@drawable/qr_code_scanner_24px"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <ImageView
+                android:id="@+id/myCart"
+                android:layout_marginEnd="8dp"
+                android:src="@drawable/shopping_cart_24px"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:tint="@color/maroon" />
+            <ImageView
+                android:id="@+id/notification"
+                android:layout_marginEnd="16dp"
+                android:src="@drawable/notifications_24px"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:tint="@color/maroon" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:padding="16dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <!-- Title -->
+                    <TextView
+                        android:fontFamily="@font/inter_18pt_bold"
+                        android:id="@+id/userName"
+                        android:layout_weight="1"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:text="Hello Akash"
+                        android:textSize="20sp"
+                        android:textColor="@color/black"/>
+                    <TextView
+                        android:id="@+id/premiumLayout"
+                        android:visibility="gone"
+                        android:layout_marginTop="4dp"
+                        android:textColor="@color/maroon"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:textSize="12sp"
+                        android:text="Premium"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                    <ImageView
+                        android:visibility="gone"
+                        android:id="@+id/premiumIcon"
+                        android:src="@drawable/quality"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"/>
+                </LinearLayout>
+
+
+
+                <!-- Contact -->
+                <TextView
+                    android:id="@+id/userNumber"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Contact : +91 8839468374"
+                    android:textColor="#555555"/>
+
+                <!-- Email -->
+                <TextView
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Email ID: user@gmail.com"
+                    android:textColor="#555555"/>
+
+            </LinearLayout>
+
+
+
+            <!-- ITEMS -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="16dp" />
+
+            <!-- Profile row -->
+            <LinearLayout
+                android:background="?attr/selectableItemBackground"
+                android:id="@+id/clickProfileLayout"
+                android:layout_marginEnd="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="12dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/person_24px"
+                    app:tint="@color/maroon" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="PROFILE"
+                    android:textColor="@color/greycolor" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/chevron_right_24px"
+                    app:tint="@color/greycolor" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dddddd"/>
+
+
+            <!-- Wallet row -->
+            <LinearLayout
+                android:background="?attr/selectableItemBackground"
+                android:id="@+id/clickWalletLayout"
+                android:layout_marginEnd="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="12dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/account_balance_wallet_24px"
+                    app:tint="@color/maroon" />
+
+                <TextView
+                    android:id="@+id/walletBalance"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="WALLET BALANCE - ₹ 500"
+                    android:textColor="@color/greycolor" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/chevron_right_24px"
+                    app:tint="@color/greycolor" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dddddd"/>
+
+            <!-- Wishlist -->
+            <LinearLayout
+                android:id="@+id/wishlistLayout"
+                android:background="?attr/selectableItemBackground"
+                android:layout_marginEnd="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="12dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/favorite_24px"
+                    app:tint="@color/maroon" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="WISHLIST"
+                    android:textColor="@color/greycolor" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/chevron_right_24px"
+                    app:tint="@color/greycolor" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dddddd"/>
+
+            <!-- My orders -->
+            <LinearLayout
+                android:id="@+id/myOrderLayout"
+                android:background="?attr/selectableItemBackground"
+                android:layout_marginEnd="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="12dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/shopping_cart_24px"
+                    app:tint="@color/maroon" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="MY ORDERS"
+                    android:textColor="@color/greycolor" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/chevron_right_24px"
+                    app:tint="@color/greycolor" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dddddd"/>
+
+            <!-- My orders -->
+            <LinearLayout
+                android:id="@+id/yourMeasurementLayout"
+                android:background="?attr/selectableItemBackground"
+                android:layout_marginEnd="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="12dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/straighten_24px"
+                    app:tint="@color/maroon" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="YOUR MEASUREMENT"
+                    android:textColor="@color/greycolor" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/chevron_right_24px"
+                    app:tint="@color/greycolor" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dddddd"/>
+            <!-- My orders -->
+            <LinearLayout
+                android:id="@+id/savedAddressLayout"
+                android:background="?attr/selectableItemBackground"
+                android:layout_marginEnd="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="12dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/location_on_24px"
+                    app:tint="@color/maroon" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="SAVED ADDRESSES"
+                    android:textColor="@color/greycolor" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/chevron_right_24px"
+                    app:tint="@color/greycolor" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dddddd"/>
+
+            <LinearLayout
+                android:background="?attr/selectableItemBackground"
+                android:id="@+id/logoutLayout"
+                android:layout_marginEnd="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingEnd="12dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/logout_24px"
+                    app:tint="@color/maroon" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:text="LOG OUT"
+                    android:textColor="@color/greycolor" />
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/chevron_right_24px"
+                    app:tint="@color/greycolor" />
+            </LinearLayout>
+
+            <View android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#dddddd"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+
+</LinearLayout >

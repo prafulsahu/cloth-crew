@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Close Icon -->
+        <ImageView
+            android:id="@+id/ivClose"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="end"
+            android:padding="4dp"
+            android:src="@drawable/close" />
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/inter_18pt_semi_bold"
+            android:text="Business Details"
+            android:textColor="@color/light_black"
+            android:textSize="18sp" />
+
+        <!-- Business Name -->
+        <EditText
+            android:id="@+id/etFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_edittext"
+            android:hint="Full Name"
+            android:padding="12dp" />
+
+        <!-- Type of Business -->
+<!--        <TextView-->
+<!--            -->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="12dp"-->
+<!--            android:fontFamily="@font/inter_18pt_semi_bold"-->
+<!--            android:text="Type of Business:"-->
+<!--            android:textColor="@color/light_black" />-->
+
+<!--        <RadioGroup-->
+<!--            android:id="@+id/rgBusinessType"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content">-->
+
+<!--            <RadioButton-->
+<!--                android:fontFamily="@font/inter_18pt_regular"-->
+<!--                android:id="@+id/rbProprietorship"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Proprietorship" />-->
+
+<!--            <RadioButton-->
+<!--                android:fontFamily="@font/inter_18pt_regular"-->
+<!--                android:id="@+id/rbPartnership"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Partnership" />-->
+
+<!--            <RadioButton-->
+<!--                android:fontFamily="@font/inter_18pt_regular"-->
+<!--                android:id="@+id/rbPvtLtd"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="Pvt. Ltd. Company" />-->
+
+<!--            <RadioButton-->
+<!--                android:fontFamily="@font/inter_18pt_regular"-->
+<!--                android:id="@+id/rbLLP"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:text="LLP" />-->
+
+<!--            <LinearLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:orientation="horizontal">-->
+
+<!--                <RadioButton-->
+<!--                    android:fontFamily="@font/inter_18pt_regular"-->
+<!--                    android:id="@+id/rbOther"-->
+<!--                    android:layout_width="wrap_content"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="Other:" />-->
+
+<!--                <EditText-->
+<!--                    android:fontFamily="@font/inter_18pt_regular"-->
+<!--                    android:id="@+id/etOtherBusiness"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_marginLeft="8dp"-->
+<!--                    android:background="@drawable/bg_edittext"-->
+<!--                    android:hint="Specify"-->
+<!--                    android:padding="8dp" />-->
+<!--            </LinearLayout>-->
+<!--        </RadioGroup>-->
+
+        <!-- Service Type -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/inter_18pt_semi_bold"
+            android:text="Service Type:"
+            android:textColor="@color/light_black" />
+
+        <Spinner
+            android:id="@+id/spServiceType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext" />
+
+        <!-- Visible ONLY when Other is selected -->
+        <EditText
+            android:id="@+id/etOtherService"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="Specify Other Service"
+            android:padding="12dp"
+            android:visibility="gone" />
+
+        <!-- Industry -->
+<!--        <EditText-->
+<!--            android:fontFamily="@font/inter_18pt_regular"-->
+<!--            android:id="@+id/etIndustry"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="12dp"-->
+<!--            android:background="@drawable/bg_edittext"-->
+<!--            android:hint="Industry / Category"-->
+<!--            android:padding="12dp" />-->
+
+        <!-- Business Address -->
+<!--        <EditText-->
+<!--            android:fontFamily="@font/inter_18pt_regular"-->
+<!--            android:id="@+id/etBusinessAddress"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="12dp"-->
+<!--            android:background="@drawable/bg_edittext"-->
+<!--            android:gravity="top"-->
+<!--            android:hint="Business Address"-->
+<!--            android:minLines="2"-->
+<!--            android:padding="12dp" />-->
+
+
+
+
+        <!-- Contact Number -->
+        <EditText
+            android:id="@+id/etContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="Phone Number"
+            android:padding="12dp"
+            android:maxLength="10"
+            android:inputType="phone" />
+
+        <!-- Email Address -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="Email Address"
+            android:padding="12dp"
+            android:inputType="textEmailAddress" />
+
+
+        <!-- City -->
+        <EditText
+            android:fontFamily="@font/inter_18pt_regular"
+            android:id="@+id/etCity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="City"
+            android:padding="12dp" />
+
+        <!-- State -->
+        <EditText
+            android:fontFamily="@font/inter_18pt_regular"
+            android:id="@+id/etState"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="State"
+            android:inputType="text"
+
+            android:padding="12dp" />
+
+        <!-- PIN -->
+        <EditText
+            android:fontFamily="@font/inter_18pt_regular"
+            android:id="@+id/etPinCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="PIN Code"
+            android:inputType="number"
+            android:padding="12dp" />
+
+        <!-- Optional Section -->
+        <TextView
+            android:fontFamily="@font/inter_18pt_medium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Where you work"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- GST -->
+        <EditText
+            android:fontFamily="@font/inter_18pt_regular"
+            android:id="@+id/etBrandName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="Brand Name"
+            android:inputType="text"
+            android:padding="12dp" />
+        <!-- Website -->
+        <EditText
+            android:id="@+id/etWebsite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="Website"
+            android:padding="12dp"
+            android:inputType="textUri" />
+
+
+        <!-- Instagram ID -->
+        <EditText
+            android:id="@+id/etInstagram"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="Instagram ID"
+            android:inputType="text"
+            android:padding="12dp" />
+
+        <!-- PAN -->
+        <EditText
+            android:fontFamily="@font/inter_18pt_regular"
+            android:id="@+id/etContactNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:hint="Contact Number"
+            android:inputType="phone"
+            android:maxLength="10"
+            android:padding="12dp" />
+
+        <!-- Email Address -->
+        <EditText
+            android:fontFamily="@font/inter_18pt_regular"
+            android:id="@+id/etEmailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/bg_edittext"
+            android:hint="Email Address"
+            android:padding="12dp" />
+
+        <EditText
+            android:fontFamily="@font/inter_18pt_regular"
+            android:id="@+id/etOfficeAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_edittext"
+            android:gravity="top"
+            android:hint="Office Address"
+            android:minLines="2"
+            android:padding="12dp" />
+
+        <!-- Upload File -->
+<!--        <Button-->
+<!--            android:id="@+id/btnUploadCertificate"-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_marginTop="16dp"-->
+<!--            android:text="Upload Registration Certificate (PDF/JPG)" />-->
+
+        <!-- Buttons -->
+        <LinearLayout
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnReset"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Reset" />
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="0dp" />
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Submit" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

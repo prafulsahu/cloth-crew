@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+
+    <item
+        android:checkable="true"
+        android:id="@+id/proPlansFragment"
+        android:title="Plans"
+        android:icon="@drawable/diamond_24px" />
+
+    <item
+        android:checkable="true"
+        android:id="@+id/savedFragment"
+        android:title="Saved"
+        android:icon="@drawable/favorite_24px" />
+    <item
+        android:checkable="true"
+        android:id="@+id/homeFragment"
+        android:title="Home"
+        android:iconTint="@color/home_icon_text_color"
+        android:background="@drawable/bottom_nav_home_background"
+        android:icon="@drawable/cc" />
+
+<!--    <item-->
+<!--        android:checkable="true"-->
+<!--        android:id="@+id/ordersFragment"-->
+<!--        android:title="Orders"-->
+<!--        android:icon="@drawable/local_mall_24px" />-->
+
+    <item
+        android:checkable="true"
+        android:id="@+id/categoryFragment"
+        android:title="Category"
+        android:icon="@drawable/category_icon" />
+
+    <item
+        android:checkable="true"
+        android:id="@+id/returnsFragment"
+        android:title="Booked"
+        android:icon="@drawable/toc_24px" />
+</menu>

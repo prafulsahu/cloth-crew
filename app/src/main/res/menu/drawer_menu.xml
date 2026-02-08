@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_profile"
+        android:title="My Profile"
+        android:icon="@drawable/add_profile_icon"/>
+
+    <item
+        android:id="@+id/nav_store_location"
+        android:title="Store Location"
+        android:icon="@drawable/location_on_24px"/>
+
+    <item
+        android:id="@+id/nav_orders"
+        android:title="Orders"
+        android:icon="@drawable/local_mall_24px"/>
+</menu>

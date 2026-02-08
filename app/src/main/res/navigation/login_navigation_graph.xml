@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/login_navigation_graph"
+    app:startDestination="@id/logInFragment">
+
+    <fragment
+        android:id="@+id/logInFragment"
+        android:name="com.socialseller.newclothcrew.ui.login.LogInFragment"
+        android:label="fragment_log_in"
+        tools:layout="@layout/fragment_log_in">
+        <action
+            android:id="@+id/action_logInFragment_to_OTPVerifyFragment"
+            app:destination="@id/OTPVerifyFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/OTPVerifyFragment"
+        android:name="com.socialseller.newclothcrew.ui.otpverify.OTPVerifyFragment"
+        android:label="fragment_o_t_p_verify"
+        tools:layout="@layout/fragment_o_t_p_verify">
+        <argument
+            android:name="mobileNumber"
+            app:argType="string" />
+        <action
+            android:id="@+id/action_OTPVerifyFragment_to_completeProfileFragment"
+            app:destination="@id/completeProfileFragment"
+            app:popUpTo="@id/logInFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+    <fragment
+        android:id="@+id/completeProfileFragment"
+        android:name="com.socialseller.newclothcrew.ui.completeprofile.CompleteProfileFragment"
+        android:label="fragment_complete_profile"
+        tools:layout="@layout/fragment_complete_profile">
+        <action
+            android:id="@+id/action_completeProfileFragment_to_measurementFragment"
+            app:destination="@id/measurementFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/measurementFragment"
+        android:name="com.socialseller.newclothcrew.ui.measurement.MeasurementFragment"
+        android:label="fragment_measurement"
+        tools:layout="@layout/fragment_measurement" />
+</navigation>

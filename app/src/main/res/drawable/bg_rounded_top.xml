@@ -1,0 +1,26 @@
+<!-- res/drawable/bg_rounded_top.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- deep red fill -->
+    <solid android:color="#7B0A0A"/> <!-- change hex to suit your red -->
+
+    <!-- only top corners rounded -->
+    <corners
+        android:topLeftRadius="24dp"
+        android:topRightRadius="24dp"
+        android:bottomLeftRadius="0dp"
+        android:bottomRightRadius="0dp" />
+
+    <!-- optional border -->
+    <stroke
+        android:width="1dp"
+        android:color="#5B0707" />
+
+    <!-- small inner padding so content doesn't touch edges -->
+    <padding
+        android:left="8dp"
+        android:top="8dp"
+        android:right="8dp"
+        android:bottom="8dp" />
+</shape>

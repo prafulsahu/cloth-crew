@@ -1,0 +1,331 @@
+<resources>
+    <string name="app_name">Cloth Crew</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="indian_flag">Indian flag</string>
+    <string name="by_continuing_i_agree_to_terms_of_use_privacy_policy"><![CDATA[By continuing, I agree to Terms of use & Privacy Policy]]></string>
+    <string name="spinner_arrow_one">spinner up and down arrow</string>
+    <string name="first_class_cloths_for_firt_class_men_women_children"><![CDATA[First Class Cloths for firt-class Men, Women & Children]]></string>
+    <string name="no_product_found">No Product Found</string>
+    <string name="terms_conditions"><![CDATA[Terms & Conditions]]></string>
+    <string name="description">This carousel neoprene ruffled gown features a fitted silhouette with flare at the bottom. Seller: Rent A Closet SKU: RIB_2578 Color: Pine Green Material: Neoprene Neck Design: Boat Neck Sleeves: Sleeveless</string>
+    <string name="back">back key</string>
+    <string name="product_image">product image</string>
+    <string name="our_collections">Our Collections</string>
+    <string name="out_top_picks_just_for_you">Out top picks, just for you!</string>
+    <string name="our_stores">Our Stores</string>
+    <string name="top_picks_best_stores_just_for_you">Top picks best stores, just for you!</string>
+    <string name="shop_by_gender">Shop By Gender</string>
+
+    <!-- Male arrays -->
+    <string-array name="male_armhole">
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+        <item>137.2</item>
+        <item>142.3</item>
+        <item>147.4</item>
+        <item>152.4</item>
+    </string-array>
+
+    <string-array name="male_shoulder">
+        <item>43.2</item>
+        <item>45.7</item>
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+        <item>66</item>
+        <item>68.6</item>
+        <item>71.1</item>
+    </string-array>
+
+    <string-array name="male_biceps">
+        <item>35.6</item>
+        <item>38.1</item>
+        <item>40.6</item>
+        <item>43.2</item>
+        <item>45.7</item>
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+    </string-array>
+
+    <string-array name="male_chest">
+        <item>91.4</item>
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+        <item>137.2</item>
+        <item>142.3</item>
+        <item>147.4</item>
+    </string-array>
+
+    <string-array name="male_waist">
+        <item>76.2</item>
+        <item>81.3</item>
+        <item>86.4</item>
+        <item>91.4</item>
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+    </string-array>
+
+    <string-array name="male_hips">
+        <item>91.4</item>
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+        <item>137.2</item>
+        <item>142.3</item>
+        <item>147.4</item>
+    </string-array>
+
+    <string-array name="male_sleeves_length">
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+        <item>66</item>
+        <item>68.6</item>
+        <item>71.1</item>
+        <item>73.7</item>
+        <item>76.2</item>
+    </string-array>
+
+    <string-array name="male_outside_leg">
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+        <item>137.2</item>
+        <item>142.3</item>
+        <item>147.4</item>
+        <item>152.4</item>
+    </string-array>
+
+    <string-array name="male_thigh">
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+        <item>66</item>
+        <item>68.6</item>
+        <item>71.1</item>
+        <item>73.7</item>
+        <item>76.2</item>
+        <item>78.7</item>
+    </string-array>
+
+    <string-array name="male_ankle">
+        <item>40.6</item>
+        <item>43.2</item>
+        <item>45.7</item>
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+        <item>66</item>
+        <item>68.6</item>
+    </string-array>
+
+    <!-- Female arrays -->
+    <string-array name="female_armhole">
+        <item>86.4</item>
+        <item>91.4</item>
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+        <item>137.2</item>
+        <item>142.3</item>
+    </string-array>
+
+    <string-array name="female_shoulder">
+        <item>38.1</item>
+        <item>40.6</item>
+        <item>43.2</item>
+        <item>45.7</item>
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+        <item>66</item>
+    </string-array>
+
+    <string-array name="female_biceps">
+        <item>30.5</item>
+        <item>33</item>
+        <item>35.6</item>
+        <item>38.1</item>
+        <item>40.6</item>
+        <item>43.2</item>
+        <item>45.7</item>
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+    </string-array>
+
+    <string-array name="female_chest">
+        <item>81.3</item>
+        <item>86.4</item>
+        <item>91.4</item>
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+        <item>137.2</item>
+    </string-array>
+
+    <string-array name="female_waist">
+        <item>66</item>
+        <item>71.1</item>
+        <item>76.2</item>
+        <item>81.3</item>
+        <item>86.4</item>
+        <item>91.4</item>
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+    </string-array>
+
+    <string-array name="female_hips">
+        <item>86.4</item>
+        <item>91.4</item>
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+        <item>137.2</item>
+        <item>142.3</item>
+    </string-array>
+
+    <string-array name="female_sleeves_length">
+        <item>43.2</item>
+        <item>45.7</item>
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+        <item>66</item>
+        <item>68.6</item>
+        <item>71.1</item>
+    </string-array>
+
+    <string-array name="female_outside_leg">
+        <item>91.4</item>
+        <item>96.5</item>
+        <item>101.6</item>
+        <item>106.7</item>
+        <item>111.8</item>
+        <item>116.8</item>
+        <item>121.9</item>
+        <item>127</item>
+        <item>132.1</item>
+        <item>137.2</item>
+        <item>142.3</item>
+        <item>147.4</item>
+    </string-array>
+
+    <string-array name="female_thigh">
+        <item>45.7</item>
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+        <item>66</item>
+        <item>68.6</item>
+        <item>71.1</item>
+        <item>73.7</item>
+    </string-array>
+
+    <string-array name="female_ankle">
+        <item>38.1</item>
+        <item>40.6</item>
+        <item>43.2</item>
+        <item>45.7</item>
+        <item>48.3</item>
+        <item>50.8</item>
+        <item>53.3</item>
+        <item>55.9</item>
+        <item>58.4</item>
+        <item>61</item>
+        <item>63.5</item>
+        <item>66</item>
+    </string-array>
+    <string-array name="service_type_list">
+        <item>Director</item>
+        <item>Photography</item>
+        <item>Makeup Artist</item>
+        <item>Event Manager</item>
+        <item>Influencer</item>
+        <item>Other</item>
+    </string-array>
+
+
+</resources>

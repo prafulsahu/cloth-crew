@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_dialog_rounding">
+
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Book Appointment"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        android:textColor="@color/black"
+        android:fontFamily="@font/inter_18pt_semi_bold"
+        android:paddingBottom="8dp"/>
+
+    <!-- Upcoming 7 days -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerDates"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:overScrollMode="never"
+        android:minHeight="80dp"/>
+
+    <!-- Time slots -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerTimes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:minHeight="80dp"
+        android:overScrollMode="never"/>
+
+    <!-- Book Button -->
+    <Button
+        android:id="@+id/btnBookAppointment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Book Appointment"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/maroon"
+        android:textColor="@android:color/white"/>
+
+    <ProgressBar
+        android:visibility="gone"
+        android:indeterminateTint="@color/maroon"
+        android:id="@+id/progressbar"
+        android:layout_gravity="center"
+        android:layout_width="40dp"
+        android:layout_height="40dp"/>
+</LinearLayout>

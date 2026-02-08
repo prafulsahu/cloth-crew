@@ -1,0 +1,180 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Top handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center"
+        android:background="@drawable/bottom_sheet_handle"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Chips -->
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chipGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:singleSelection="true"
+        android:layout_gravity="center"
+        app:chipSpacing="8dp">
+
+        <com.google.android.material.chip.Chip
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:id="@+id/chipQr"
+            style="@style/CustomChoiceChip"
+            android:text="QR Code" />
+
+        <com.google.android.material.chip.Chip
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:id="@+id/chipBank"
+            style="@style/CustomChoiceChip"
+            android:text="Bank Details" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- QR Code Layout -->
+    <LinearLayout
+        android:id="@+id/layoutQr"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="24dp">
+
+        <ImageView
+            android:id="@+id/imgQr"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@drawable/dummy"
+            android:contentDescription="QR Code" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scan this code to pay"
+            android:paddingTop="8dp"
+            android:textSize="16sp"
+            android:textColor="#333333"/>
+    </LinearLayout>
+
+    <!-- Bank Details Layout -->
+    <LinearLayout
+        android:id="@+id/layoutBank"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="24dp"
+        android:visibility="gone">
+
+        <TextView
+
+            android:id="@+id/etAccountName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/black"
+            android:text="A/C Holder Name : Praful Sahu"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/etAccountNumber"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Account Number : 1245788956231245"
+            android:inputType="number"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/black"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/etIfsc"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="IFSC Code : ISB0001NB"
+            android:inputType="textCapCharacters"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/black"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+    </LinearLayout>
+    <!-- Upload File Section -->
+    <LinearLayout
+        android:id="@+id/layoutUpload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/rounded_edittext"
+        android:padding="12dp">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_upload"
+            app:tint="?attr/colorPrimary"
+            android:contentDescription="Upload icon" />
+
+        <TextView
+            android:id="@+id/tvUpload"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Upload Image or PDF"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:paddingStart="12dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:id="@+id/btnChooseFile"
+            android:text="Choose File"
+            android:textAllCaps="false"
+            android:textColor="@color/white"/>
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:visibility="gone"
+        android:id="@+id/inputLayout"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <EditText
+            android:layout_marginTop="16dp"
+            android:id="@+id/etAmount"
+            android:layout_width="match_parent"
+            android:enabled="false"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_18pt_regular"
+            android:textColor="@color/black"
+            android:background="@drawable/rounded_edittext"
+            android:hint="Minimum amount - ex. 100"
+            android:textColorHint="@color/heading_grey"
+            android:padding="12dp"
+            android:textSize="16sp"/>
+
+        <!-- Upload button (hidden initially) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnUploadFile"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Fund Request"
+            android:textAllCaps="false"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="?attr/colorPrimary"
+            android:textColor="@android:color/white"/>
+    </LinearLayout>
+
+
+</LinearLayout>

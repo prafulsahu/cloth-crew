@@ -1,0 +1,6 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected/Activated item -->
+    <item android:state_activated="true" android:drawable="@color/maroon" />
+    <!-- Default unselected -->
+    <item android:drawable="@android:color/transparent" />
+</selector>
